@@ -1,0 +1,7 @@
+--- ROUTING LOG for Router: R1 (Student ID: 23042053) ---
+No.	SrcIP		DstIP		Result		Details
+11	50.0.0.50	10.0.0.10	Forwarded	TTL:64->63	NH:Direct Connected
+12	50.0.0.50	10.0.0.10	Forwarded	TTL:64->63	NH:Direct Connected
+14	50.0.0.50	10.0.0.10	Forwarded	TTL:64->63	NH:Direct Connected
+16	50.0.0.50	10.0.0.10	Forwarded	TTL:64->63	NH:Direct Connected
+18	50.0.0.50	10.0.0.10	Forwarded	TTL:64->63	NH:Direct Connected

@@ -1,0 +1,18 @@
+(你只需要在需要模拟 R3 时，将 forward.c 顶部的 MY_INTERFACES 替换成 R3_INTERFACES 的内容，并将 #define ROUTER_NAME "R3" 即可。)
+
+3. 下一步操作流程
+由于你现在模拟的是 R2，R2 拥有一个全新的直连网段 (50.0.0.0/24)，并且它通过 R1 (40.0.0.1) 和 R3 (70.0.0.1) 学习路由。
+
+保存代码：将 forward.c 替换为步骤 1 中的 R2 配置。
+
+抓包：你需要抓取包含 R2 视角流量的 input.pcap。
+
+在 GNS3 中，抓取 R2 和 R1 之间的连线 上的流量。
+
+制造流量：在 PC1 上 ping 50.0.0.50 (确保 R2 看到去和回的 Ping 包)；等待 RIP 包。
+
+保存：另存为 input.pcap。
+
+重新编译：gcc -o router_sim forward.c -lws2_32
+
+运行：运行 router_sim.exe。
